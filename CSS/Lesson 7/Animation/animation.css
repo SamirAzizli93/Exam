@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#page_1{
+    background-color: rgb(71, 71, 10);
+    height: 100vh;
+
+    display: flex;
+    
+
+    gap: 30px;
+   
+
+}
+#page_2{
+    background-color: green;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 30px;
+
+}
+
+#page_3{
+    background-color: red;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    gap: 30px;
+
+}
+h1{
+    transform: translateY(-1000px);
+    animation: h1 1s forwards;
+}
+
+a{
+    border: 2px solid white;
+    padding: 20px 50px;
+    color: white;
+}
+
+p{
+    transform: translateX(-2000px);
+    animation: p 1s forwards;
+}
+
+@keyframes h1 {
+    to{
+        transform: translateY(0);
+    }
+    
+}
+
+@keyframes p {
+    to{
+        transform: translateX(0);
+    }
+    
+}

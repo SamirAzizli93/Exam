@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    font-family: monospace;
+
+}
+/* -----------------PICTURE - 1----------------------
+.main{
+    width: 510px;
+    height: 510px;
+    background-color: rgb(156, 155, 155);
+    border: 2px dashed rgb(8, 8, 8);
+    position: relative;
+}
+
+.box{
+    width: 170px;
+    height: 170px;
+    background-color: rgb(65, 201, 235);
+    border: 1px solid black;
+    text-align: center;
+    font-size: 25px;
+}
+
+.box-2{
+    background-color: yellowgreen;
+}
+*/
+
+/*----------------PICTURE - 2 -----------------------
+.main{
+    width: 600px;
+    height: 600px;
+    background-color: aquamarine;
+    border: 2px solid black;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    background-color: rgb(57, 154, 235);
+    position: relative;
+}
+.box-2{
+    background-color: yellowgreen;
+    top: 2em;
+    left: 2em;
+}
+
+*/
+/* -----------PICTURE-3 -------------------
+.main{
+    width: 600px;
+    height: 600px;
+    background-color: aquamarine;
+    border: 2px solid black;
+    position: relative;
+}
+.box{
+    background-color: rgb(128, 128, 248);
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    
+}
+
+.box-2{
+    background-color: yellow;
+    position: absolute;
+    right: 0;
+}
+    */
+/*-----------PICTURE-4------------------
+.main{
+    background-color: bisque;
+    border: 2px solid black;
+    width: 600px;
+    height: 600px;
+
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(45, 209, 168);
+    border: 1px solid black;
+}
+.box-3{
+    background-color: darkgreen;
+    position: fixed;
+    top: 0;
+    right: 0;
+
+}
+*/
+/* --------------- PICTURE-5 ----------
+.main{
+    width: 600px;
+    height: 600px;
+    background-color: blueviolet;
+    border: 2px solid black;
+    position: relative;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border: 1px solid black;
+}
+
+.box-2{
+    background-color: green;
+    position: absolute;
+    right: 0;
+}
+    */
+
+.main{
+    width: 600px;
+    height: 600px;
+    background-color: rgb(112, 48, 48);
+    border: 2px solid black;
+}
+
+.box{
+    width: 200px;
+    height: 200px;
+    background-color: azure;
+    border: 1px solid black;
+    position: relative;
+}
+
+.box-2{
+    background-color: aqua;
+    top: 50px;
+    left: 50px;
+}
+.box-3{
+}

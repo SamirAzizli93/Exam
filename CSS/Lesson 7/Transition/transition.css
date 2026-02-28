@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+  
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box{
+    background-color: yellowgreen;
+    width: 200px;
+    height: 200px;
+    transition-property: background-color;
+    transition-duration: 2s;
+}
+.box:hover{
+    background-color: red;
+}

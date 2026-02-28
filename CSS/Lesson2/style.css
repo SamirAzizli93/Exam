@@ -1,0 +1,29 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navigation-bar{
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.logo-bar, .special_bird{
+  color: purple;
+  size: 100%;
+}
+a{
+  text-decoration: none;
+  color: purple;
+}
+ul{
+  list-style: none;
+  display: flex;
+  gap: 50px;
+}
+li{
+  display: inline;
+  z-index: ;
+}
